@@ -33,11 +33,17 @@ Open a Windows desktop over RDP or a terminal over SSH. The extension handles th
 - **Tailscale (beta)** — The remote computer must already be on your Tailscale network. You'll need permission to access it and RDP or SSH enabled on that computer.
 - **Direct LAN connection** — Install the [Windows helper 1.9.3](https://benriapp.com/rdp/en/) on the computer running Chrome.
 
-One RDP destination is free. Additional RDP destinations require a subscription. SSH connections don't count toward the RDP limit.
+Set up RDP as usual with your Windows username and the remote PC’s address (its Tailscale IPv4 address for Tailscale connections). Even if you only connect over a LAN, you can save multiple RDP and SSH profiles, organize them with groups and tags, and search for the one you need.
+
+The free plan covers one RDP destination, regardless of how many profiles you save. Additional RDP destinations require a subscription. SSH connections don't count toward the RDP limit.
 
 [Chrome Web Store 1.14.4](https://chromewebstore.google.com/detail/benriapp-rdp-extension/jmogbgcjdblmogmaffdkknjfdiokekfg) · [Setup guide and pricing](https://benriapp.com/rdp/en/) · [How to use RDP and SSH in Chrome with Tailscale](https://benriapp-guides.blogspot.com/2026/12/one-laptop-two-remote-screens-how-to.html)
 
-**在 Chrome 标签页里用 RDP 远程操作 Windows，或通过 SSH 打开终端。** 通过 Tailscale（测试版）连接时，本地只需 Chrome 和这个扩展，无需安装辅助程序，也不用自己搭建专用中转服务器。远程设备须加入同一 Tailscale 网络，启用 RDP 或 SSH，并允许你访问。通过局域网直连时，本地 Windows 电脑需要安装辅助程序。首个 RDP 连接目标免费，增加目标需要订阅，SSH 不占用 RDP 名额。
+**在 Chrome 标签页里用 RDP 远程操作 Windows，或通过 SSH 打开终端。** 通过 Tailscale（测试版）连接时，本地只需 Chrome 和这个扩展，无需安装辅助程序，也不用自己搭建专用中转服务器。远程设备须加入同一 Tailscale 网络，启用 RDP 或 SSH，并允许你访问。通过局域网直连时，本地 Windows 电脑需要安装辅助程序。
+
+设置 RDP 时，像平常一样填写 Windows 用户名和远程电脑的地址（使用 Tailscale 时填对方的 Tailscale IPv4 地址）。即使只在局域网内使用，也可以保存多个 RDP 和 SSH 连接配置，按组和标签整理，搜索后直接选择。
+
+无论保存多少个配置，首个 RDP 连接目标免费，增加目标需要订阅，SSH 不占用 RDP 名额。
 
 ---
 
@@ -50,6 +56,8 @@ Chromeのタブに、RDPなら接続先のWindowsデスクトップ、SSHなら�
 - **Tailscale（β）経由**　接続先のPCをあらかじめ同じTailscaleネットワークに参加させ、RDPまたはSSHを有効にします。自分に接続が許可されているPCで使ってください。
 - **LANで直接接続**　手元のWindows PCに[補助アプリ 1.9.3](https://benriapp.com/rdp/)を入れて使います。
 
-RDPの接続先は1台まで無料です。追加にはサブスクリプションが必要です。SSHはRDPの利用枠を消費しません。
+RDPの設定では、普段と同じように接続先のアドレス（Tailscale経由ならそのPCのTailscale IPv4アドレス）とWindowsのユーザー名を指定します。LAN内だけで使う場合も、複数のRDP・SSHの接続先を保存してグループやタグで整理できるので、使いたいPCやサーバーを検索してすぐに選べます。
+
+保存件数にかかわらず、無料で使えるRDPの接続先は1台です。追加にはサブスクリプションが必要です。SSHはRDPの利用枠を消費しません。
 
 [Chrome ウェブストアから追加](https://chromewebstore.google.com/detail/benriapp-rdp-extension/jmogbgcjdblmogmaffdkknjfdiokekfg) · [接続手順と料金](https://benriapp.com/rdp/) · [noteで読む｜ChromeでRDPとSSHを使う](https://note.com/benriapp_com/n/n5666f229a78b)
