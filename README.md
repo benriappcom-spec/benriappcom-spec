@@ -26,7 +26,7 @@ The workflow tools above have Japanese interfaces. Runbook, Forecast Studio and 
 
 ## BenriApp RDP Extension
 
-[Windows helper 1.9.3 · LAN接続用の補助アプリ](https://benriapp.com/rdp/) · [Chrome Web Store 1.14.1](https://chromewebstore.google.com/detail/benriapp-rdp-extension/jmogbgcjdblmogmaffdkknjfdiokekfg)
+[Windows helper 1.9.3 · LAN接続用の補助アプリ](https://benriapp.com/rdp/) · [Chrome Web Store 1.14.4](https://chromewebstore.google.com/detail/benriapp-rdp-extension/jmogbgcjdblmogmaffdkknjfdiokekfg)
 
 在 Chrome 的不同标签页中查看同一台远程 Windows 电脑的最多三个屏幕。一个 RDP 目标免费，添加更多目标需要订阅。
 
@@ -40,7 +40,7 @@ I built this because I wanted to use RDP in a browser without running my own gat
 
 One RDP destination is free. Additional destinations require a subscription.
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/benriapp-rdp-extension/jmogbgcjdblmogmaffdkknjfdiokekfg) · [Setup guide](https://benriapp.com/rdp/en/)
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/benriapp-rdp-extension/jmogbgcjdblmogmaffdkknjfdiokekfg) · [Setup guide](https://benriapp.com/rdp/en/) · [Use two remote screens on one laptop](https://benriapp-guides.blogspot.com/2026/12/one-laptop-two-remote-screens-how-to.html)
 
 ---
 
